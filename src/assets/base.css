@@ -1,0 +1,172 @@
+/* 二手车管理系统 - 设计token */
+:root {
+  /* 主色调 */
+  --uc-primary: #409eff;
+  --uc-primary-light: #66b1ff;
+  --uc-primary-lighter: #d9ecff;
+  --uc-primary-dark: #337ecc;
+
+  /* 功能色 */
+  --uc-success: #67c23a;
+  --uc-warning: #e6a23c;
+  --uc-danger: #f56c6c;
+  --uc-info: #909399;
+
+  /* 背景色 */
+  --uc-bg-page: #f0f2f5;
+  --uc-bg-card: #ffffff;
+  --uc-bg-menu: #1d1e2c;
+  --uc-bg-menu-active: #409eff;
+
+  /* 文字色 */
+  --uc-text-primary: #303133;
+  --uc-text-regular: #606266;
+  --uc-text-secondary: #909399;
+  --uc-text-placeholder: #c0c4cc;
+
+  /* 边框 */
+  --uc-border-color: #dcdfe6;
+  --uc-border-light: #e4e7ed;
+  --uc-border-lighter: #ebeef5;
+
+  /* 间距 */
+  --uc-spacing-xs: 4px;
+  --uc-spacing-sm: 8px;
+  --uc-spacing-md: 16px;
+  --uc-spacing-lg: 24px;
+  --uc-spacing-xl: 32px;
+
+  /* 圆角 */
+  --uc-radius-sm: 4px;
+  --uc-radius-md: 8px;
+  --uc-radius-lg: 12px;
+
+  /* 阴影 */
+  --uc-shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.08);
+  --uc-shadow-md: 0 2px 12px rgba(0, 0, 0, 0.1);
+  --uc-shadow-lg: 0 4px 20px rgba(0, 0, 0, 0.12);
+
+  /* 菜单 */
+  --uc-menu-bg: linear-gradient(180deg, #1d1e2c 0%, #2b2d3a 100%);
+  --uc-menu-text: #bfcbd9;
+  --uc-menu-active-text: #ffffff;
+  --uc-menu-hover-bg: rgba(64, 158, 255, 0.15);
+  --uc-menu-width: 240px;
+
+  /* 表单 */
+  --uc-form-label-width: 120px;
+}
+
+/* 全局重置 */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    'PingFang SC',
+    'Microsoft YaHei',
+    'Helvetica Neue',
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: var(--uc-text-primary);
+  background-color: var(--uc-bg-page);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 页面卡片容器 */
+.uc-card {
+  background: var(--uc-bg-card);
+  border-radius: var(--uc-radius-md);
+  box-shadow: var(--uc-shadow-sm);
+  padding: var(--uc-spacing-lg);
+  margin-bottom: var(--uc-spacing-lg);
+}
+
+/* 操作栏 */
+.uc-operate {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--uc-spacing-sm);
+  margin-bottom: var(--uc-spacing-md);
+}
+
+/* 搜索区域 */
+.uc-search {
+  background: var(--uc-bg-card);
+  border-radius: var(--uc-radius-md);
+  box-shadow: var(--uc-shadow-sm);
+  padding: var(--uc-spacing-lg);
+  margin-bottom: var(--uc-spacing-md);
+}
+
+/* 表格容器 */
+.uc-table-wrapper {
+  background: var(--uc-bg-card);
+  border-radius: var(--uc-radius-md);
+  box-shadow: var(--uc-shadow-sm);
+  padding: var(--uc-spacing-md);
+}
+
+/* 分页容器 */
+.uc-pagination {
+  display: flex;
+  justify-content: flex-end;
+  padding: var(--uc-spacing-md) var(--uc-spacing-md) 0;
+}
+
+/* 页面头部 */
+.uc-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--uc-spacing-md) var(--uc-spacing-lg);
+  background: var(--uc-bg-card);
+  border-radius: var(--uc-radius-md);
+  box-shadow: var(--uc-shadow-sm);
+  margin-bottom: var(--uc-spacing-md);
+}
+
+.uc-page-header__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--uc-text-primary);
+}
+
+.uc-page-header__breadcrumb {
+  font-size: 13px;
+  color: var(--uc-text-secondary);
+}
+
+/* 下拉框样式 */
+.uc-select-dropdown-wide {
+  max-width: 500px !important;
+}
+
+.uc-select-dropdown-wide .el-select-dropdown__item {
+  white-space: normal !important;
+  height: auto !important;
+  padding: 8px 20px !important;
+  line-height: 1.5 !important;
+}
+
+/* 让el-select选中文本溢出时显示省略号并显示tooltip */
+.el-select .el-input__inner {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 对话框内容区 */
+.uc-dialog-body {
+  max-height: 60vh;
+  overflow-y: auto;
+  padding-right: var(--uc-spacing-sm);
+}

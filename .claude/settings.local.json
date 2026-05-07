@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mv src/components/CreateContractCompooent.vue src/components/CreateContractComponent.vue)",
+      "Bash(npm run *)"
+    ],
+    "additionalDirectories": [
+      "d:\\code\\vue\\UsedCar\\src\\components"
+    ]
+  }
+}
